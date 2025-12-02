@@ -1,3 +1,4 @@
+#Codigo Sin terminar
 def pyramid(n):
     lista=[]
     s= ""
